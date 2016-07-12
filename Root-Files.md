@@ -16,6 +16,33 @@ The template specifies two settings:
 
 Provides common editor settings for various text file formats like .js, .ts, .html, etc. Useful for enforcing coding styles across the development team, although it makes sense only if used with editors that understand this file.
 
-Some editors and IDE's like JetBrains WebStorm have built-in support for .editorconfig, while others like VS Code need an extension to be installed.
+Some editors and IDE's like JetBrains WebStorm have built-in support for .editorconfig, while others like VS Code need an [extension](https://marketplace.visualstudio.com/items?itemName=EditorConfig.EditorConfig) to be installed.
 
 You can find more details [here](http://editorconfig.org/). Editor and IDE support details can be found [here](http://editorconfig.org/#download).
+
+## .firebaserc
+> Should be removed (unless you're using Firebase for deployment and want to reuse the file)
+
+As part of the template's continuous integration, the production build is deployed to Firebase hosting. This file specifies the Firebase project to deploy to.
+
+## .gitignore
+> Keep, if you plan to use Git version control for your project.
+
+Git configuration file specifying files and folders that should be included in version control.
+
+## .npmrc
+> Can be removed or customized as needed.
+
+Contains configuration for the NPM tool. See [here](https://docs.npmjs.com/files/npmrc) and [here](https://docs.npmjs.com/misc/config) for more details.
+
+Out-of-the-box, there is only one configuration that specifies that strict SSL certificate checking should not be performed when installing packages from NPM. This is useful when developing behind a firewall.
+If you do not have firewall restrictions, you can remove the file or customize it for your project purposes.
+
+## .pre-commit
+> Keep, if you plan to use Git version control for your project.
+
+This is a Git hook script that is run before you commit your changes to the local repository. Out-of-the-box, it runs a ```gulp vet``` command that vets your code (includes compilation and static analysis of various areas and optionally unit tests), and allows the commit to proceed only if there are no issues.
+
+This hook is set-up automatically when ```npm install``` is executed.
+
+You can add or modify this file to control what is executed before each commit.
