@@ -46,3 +46,63 @@ This is a Git hook script that is run before you commit your changes to the loca
 This hook is set-up automatically when ```npm install``` is executed.
 
 You can add or modify this file to control what is executed before each commit.
+
+## .typingsrc
+> Can be removed or customized as needed
+
+TBD
+
+## .travis.yml
+> Should be removed (unless you are using Travis CI for continuous integration and want to reuse the file)
+
+TBD
+
+## bower.json
+> Do not remove
+
+TBD
+
+## CONTRIBUTING.md
+> Should be removed
+
+TBD
+
+## firebase.json
+> Should be removed (unless you are using Firebase for deployment and want to reuse the file)
+
+TBD
+
+## gulp.config.js
+> Should not be removed.
+
+TBD
+
+## gulpfile.js
+> Should not be removed
+
+TBD
+
+## LICENSE
+> Should be removed.
+
+TBD
+
+## package.json
+> Should not be removed.
+
+TBD
+
+## README.md
+> Should be removed.
+
+TBD
+
+## tsconfig.json
+> Keep, if you are using Typescript for your development
+
+TBD
+
+## typings.json
+> Should not be removed
+
+TBD
